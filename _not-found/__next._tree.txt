@@ -9,4 +9,4 @@
 :HL["/3t-labs/_next/static/css/db0374f13d4cd3b5.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"SpRXyEv4yl1sssRFXOhT-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ITzLzxMVf-U40OsO1NfRT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
