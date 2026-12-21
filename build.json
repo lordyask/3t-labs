@@ -1,1 +1,1 @@
-{"product":"TTT LAB","build":"lab-0021+20261221+e4bffed","source":"lordyask/esports-manager@beta-3.0 e4bffed","scope":"Notificacao de inscricao automatica na Challenger League (preparo INC-07)","env":"p00","tests":"299/299","note":"Experimental. Motor, save e regras inalterados. LIVE preservada."}
+{"product":"TTT — Towards The Top","build":"lab-0022+20261221+7386a03","source":"7386a03","scope":"INC-07: desempate BO3, Masters e Rivals","env":"p00","tests":"306/306","note":"Ambiente experimental; save schema 12"}
