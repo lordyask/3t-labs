@@ -1,1 +1,1 @@
-{"product":"TTT LAB","build":"lab-0027+20261222+3545727","source":"3545727","scope":"INC-09A: K integral com proteção de 150 NP; organizações IA na Ascensão Nexus (1 Ranked a cada 4 atividades)","env":"p00","tests":"332/332","note":"Ambiente experimental. Proporção da IA a reavaliar após Scrims e Amistosos."}
+{"product":"TTT","build":"lab-0028","source":"6ce9ef1","scope":"INC-09B.0/.1 + correcao visual do treinamento","env":"LAB","tests":"343/343 + e2e","note":"experimental; partidas de Scrim e Amistoso ainda nao jogaveis"}
